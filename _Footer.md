@@ -1,2 +1,1 @@
-Yang et al. (2019) 로 en-de에서의 양상 분석
-Clinchant et al. (2019) 로 en-de와 en-pt 비교
+[1](https://arxiv.org/pdf/1908.05672.pdf) [2](https://arxiv.org/pdf/1908.05672.pdf)
