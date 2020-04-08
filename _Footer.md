@@ -1,1 +1,0 @@
-[1](https://arxiv.org/pdf/1908.05672.pdf) [2](https://arxiv.org/pdf/1908.05672.pdf)
